@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brassroot Orchard Maze — 9 Gears, 4 Season Gates, 2 Sentries</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wrap">
+  <section id="stage">
+    <canvas id="game" width="960" height="640"></canvas>
+    <p id="hintbar">WASD / arrow keys to walk &middot; click a path to stroll there &middot; H spends an acorn hint &middot; R restarts the grove</p>
+  </section>
+  <aside id="side">
+    <h1>Brassroot<br>Orchard Maze</h1>
+    <p class="tag">9 gears &middot; 4 season gates &middot; 2 sentries</p>
+    <div class="stat"><span>TIME</span><strong id="st-time">0:00</strong></div>
+    <div class="stat"><span>STEPS</span><strong id="st-steps">0</strong></div>
+    <div class="stat"><span>GEARS</span><strong id="st-gears">0 / 9</strong></div>
+    <div class="stat"><span>SEASON</span><strong id="st-season">Spring</strong></div>
+    <div class="stat"><span>GROVE</span><strong id="st-grove">1 / 5</strong></div>
+    <div class="stat"><span>ACORNS</span><strong id="st-acorns">3</strong></div>
+    <div class="seasonbar"><div id="seasonfill"></div></div>
+    <p class="seasonnote" id="seasonnote">Spring gates stand open. The season turns every 12 seconds.</p>
+    <canvas id="minimap" width="220" height="150"></canvas>
+    <p class="mapnote">Explored <strong id="st-explored">0%</strong> of this grove</p>
+    <p id="message">Gather every brass gear, mind the sentry beetles, and slip out through the orchard gate.</p>
+    <button id="btn-hint" type="button">Spend an acorn hint (H)</button>
+    <button id="btn-restart" type="button">Restart grove (R)</button>
+    <ul class="legend">
+      <li><i class="sw gear"></i> brass gear — all 9 open the way out</li>
+      <li><i class="sw gate"></i> season gate — opens only in its season</li>
+      <li><i class="sw sentry"></i> sentry beetle — a touch costs +10s</li>
+      <li><i class="sw blossom"></i> blossom — your checkpoint</li>
+      <li><i class="sw portal"></i> root portal — step in, pop out</li>
+    </ul>
+  </aside>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
